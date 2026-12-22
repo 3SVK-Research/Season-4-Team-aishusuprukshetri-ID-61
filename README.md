@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ALYA research submission — Season 4, Team aishusuprukshetri (ID 61)
 
 This folder is a **source-audited research draft and evaluation package**, not a completed empirical submission. The paper preserves the approved title, author order, and affiliations. It describes only features found in the pinned application source and marks the evaluation as pending.
@@ -52,3 +53,21 @@ No rater rows, endpoint outputs, latency values, reliability percentages, or ben
 ## Current submission status
 
 The manuscript is not ready to be represented as a completed empirical study. Before submission, the team should execute the protocol, report actual measurements and uncertainty, independently verify the build and live deployment, resolve the API authentication gap noted in the paper, check that deletion covers every relevant collection, and confirm any challenge-specific formatting rules against the official submission instructions.
+=======
+# 🚀 3SVK Season 4 Workspace — Team aishusuprukshetri
+
+Welcome to the official project repository for Team aishusuprukshetri in the 3SVK National Research & Cloud Innovation Challenge Season 4.
+
+- **Team Roster & Details**
+  - **Team Name / ID:** aishusuprukshetri (ID: 61)
+  - **Team Leader:** Aishwarya (Shetty Institute of Technology (SIT), Gulbarga, Karnataka)
+  - **Team Member:** Raghavendra (Shetty Institute of Technology (SIT), Gulbarga, Karnataka) — [GitHub Profile](https://github.com/Raghu2424)
+
+## 📦 Repository Structure & Submission Requirements
+
+All project components must be committed inside this repository:
+
+- `paper.md` — Technical Write-up / Research Paper submission
+- `/src/` — Source Code, Jupyter Notebooks, and Implementation Scripts
+- `/assets/` — Diagrams, Documentation, and Media Assets
+>>>>>>> origin/main
