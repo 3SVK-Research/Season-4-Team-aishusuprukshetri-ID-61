@@ -1,0 +1,11 @@
+flowchart LR
+  U[User] --> UI[React 19 / TypeScript client]
+  UI --> AUTH[Firebase Authentication<br/>Google provider]
+  UI <-->|UID-scoped reads and writes| DB[(Cloud Firestore<br/>users/{uid}/...)]
+  AUTH --> UI
+  UI -->|POST request with selected context| API[Express API<br/>server.ts / Vercel API bundle]
+  API -->|GoogleGenAI request| GEM[Gemini model endpoint]
+  GEM --> API
+  API -->|JSON or text response| UI
+  UI -->|User-approved mutations| DB
+  WARN[Security limitation:<br/>server-side ID-token verification not evidenced] -.-> API

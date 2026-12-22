@@ -1,0 +1,29 @@
+{
+  "project": "ALYA Personal AI",
+  "repository": "https://github.com/Raghu2424/ALYA-Personal-AI",
+  "audited_commit": "8eef3902a3247282bf6c5681f07cb088fd734a67",
+  "audit_date_utc": "2026-12-22",
+  "audit_basis": "Public source files at the pinned repository revision; not cloned, built, linted, or executed during preparation.",
+  "application_source_copied_here": false,
+  "reason_not_copied": "The upstream project is the implementation under study; duplicating it would create a second, potentially divergent copy. This package includes only reproducible evaluation support.",
+  "implementation_files_inspected": [
+    "package.json",
+    "server.ts",
+    "api/index.js",
+    "firestore.rules",
+    "src/App.tsx",
+    "src/context/AuthContext.tsx",
+    "src/context/DataContext.tsx",
+    "src/lib/api.ts",
+    "src/lib/firebase.ts",
+    "src/types.ts",
+    "src/components/views/ChatView.tsx",
+    "src/components/views/GoalsView.tsx",
+    "src/components/views/TasksView.tsx",
+    "src/components/views/JournalView.tsx",
+    "src/components/views/InsightsView.tsx",
+    "vercel.json (build/rewrite configuration inspected through the pinned GitHub contents record)"
+  ],
+  "challenge_repository": "https://github.com/3SVK-Research/Season-4-Team-aishusuprukshetri-ID-61",
+  "challenge_repository_status": "URL returned HTTP 404 during preparation; no contents used."
+}

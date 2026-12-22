@@ -1,0 +1,21 @@
+flowchart TD
+  A[Google sign-in] --> B[Client reads UID-scoped Firestore records]
+  B --> C{User-selected AI feature}
+  C -->|Chat| D[Build chat context]
+  C -->|Break goal / create plan| E[Build goal and task context]
+  C -->|Recommend task| F[Build pending-task and goal context]
+  C -->|Journal / insights| G[Build reflection and progress context]
+  D --> H[POST JSON to Express endpoint]
+  E --> H
+  F --> H
+  G --> H
+  H --> I[Bound and format request fields]
+  I --> J[Gemini generation attempt]
+  J --> K{Usable response?}
+  K -->|Yes| L[Return generated output]
+  K -->|No / error| M[Endpoint-specific deterministic fallback]
+  L --> N[User reviews output]
+  M --> N
+  N --> O{Save or accept?}
+  O -->|Confirm| P[Write user-approved changes to Firestore]
+  O -->|Edit / reject| Q[No automatic task execution]

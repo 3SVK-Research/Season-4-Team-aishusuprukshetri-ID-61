@@ -1,0 +1,25 @@
+sequenceDiagram
+  actor User
+  participant Client as React client
+  participant Auth as Firebase Auth
+  participant DB as Cloud Firestore
+  participant API as Express API
+  participant LLM as Gemini
+  User->>Client: Sign in and invoke an AI feature
+  Client->>Auth: Google sign-in / observe auth state
+  Auth-->>Client: Authenticated user UID
+  Client->>DB: Read user/{uid} context via Firebase SDK
+  DB-->>Client: Goals, tasks, memories, journal, chat records
+  Client->>API: POST request + selected context JSON
+  Note over API: Inspected handlers accept posted context; server-side Firebase token verification not evidenced
+  API->>LLM: Prompt + bounded context
+  LLM-->>API: Generated content or error
+  alt Usable model output
+    API-->>Client: JSON/text output
+  else Generation/parse failure
+    API-->>Client: Deterministic fallback for supported routes
+  end
+  Client-->>User: Preview and allow edits
+  User->>Client: Confirm selected task changes
+  Client->>DB: Persist approved records under user UID
+  DB-->>Client: Listener update
